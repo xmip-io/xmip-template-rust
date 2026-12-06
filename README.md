@@ -3,12 +3,13 @@
 This repository is the starter snapshot for a Rust Xmip module repository. It is
 not an Xmip runtime capability.
 
-For a .NET 11 surface — the PowerShell module, the MAUI desktop GUI or the
-Blazor web GUI — use
+For a .NET 11 surface — the PowerShell module, the desktop graphical user
+interface (GUI) in .NET Multi-platform App UI (MAUI) or the Blazor web GUI
+— use
 [xmip-template-dotnet](https://github.com/xmip-io/xmip-template-dotnet)
-instead. ADR-0014: those surfaces are .NET 11 over the C ABI; the command
-line is Rust, on the runtime's traits (amendments 2026-10-12 and
-2026-11-17).
+instead. Architecture decision record ADR-0014: those surfaces are .NET 11
+over the C application binary interface (ABI); the command line is Rust, on
+the runtime's traits (amendments 2026-10-12 and 2026-11-17).
 
 A repository generated from this template has independent history. Later
 template changes do not rewrite generated repositories, but for one file:

@@ -18,10 +18,13 @@ and the cause was invisible because each repository compiled fine on its own.
    description and the repository URL. The package name must equal the
    repository name.
 4. Replace the template title and instructions in `README.md`.
-5. Complete `ARCHITECTURE.md`: classification, maturity, owning capability,
-   responsibility, public contracts, dependencies and non-responsibilities.
-6. Keep the full AGPL-3.0 license in `LICENSE` and `license.workspace =
-   true` in `Cargo.toml`, the estate root's AGPL-3.0-or-later.
+5. State in `README.md`, the repository's one document (ADR-0020 clause 1),
+   its responsibility, its public contracts and what it does not do; its
+   classification, maturity, owning capability and dependencies are
+   `architecture.toml`'s, declared in item 2.
+6. Keep the full GNU Affero General Public License (AGPL-3.0) in `LICENSE`
+   and `license.workspace = true` in `Cargo.toml`, the estate root's
+   AGPL-3.0-or-later.
 7. Add verification that proves the repository's accepted responsibility and
    contracts.
 8. Inherit the shared governance defaults as `README.md`, *Shared governance*,
