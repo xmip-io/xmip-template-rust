@@ -1,7 +1,7 @@
 # Xmip repository template — Rust
 
 This repository is the starter snapshot for a Rust Xmip module repository. It is
-not an Xmip runtime capability.
+not a Xmip runtime capability.
 
 For a .NET 11 surface — the PowerShell module, the desktop graphical user
 interface (GUI) in .NET Multi-platform App UI (MAUI) or the Blazor web GUI
