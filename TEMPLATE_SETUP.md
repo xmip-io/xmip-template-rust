@@ -53,7 +53,7 @@ xmip-context = { workspace = true }
 ```
 
 ```rust
-use xmip_context::MessageContext;
+use xmip_context::Context;
 ```
 
 ## This is a snapshot
